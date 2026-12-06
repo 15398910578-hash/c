@@ -7,7 +7,7 @@ static int answer;
 static int visited[MAXN + 1];
 
 void dfs(long long x) {
-    if (visited[x]) return 1;
+    if (visited[x]) return;
 
     visited[x] = 1;
     if (x > answer) answer = x;
