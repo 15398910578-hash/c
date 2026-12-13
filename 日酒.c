@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<string.h>
-
+//
 static char str[1005],stk[10005];
 static int top=0,len6=0;
 

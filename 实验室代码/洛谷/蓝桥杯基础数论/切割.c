@@ -17,3 +17,4 @@ int main(){
 //    result = wn*hn;
     printf("%lld",result);
 }
+//
